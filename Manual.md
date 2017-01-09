@@ -2,7 +2,7 @@
   <img src="https://joinlunar.com/wp-content/uploads/2016/10/blue-red-dots.png" width="320px"/>
 </p>
 
-# Overview
+### Overview
 > Each item represents a part of the SCRUM schedule; defining the purpose, goals, and issues solved by each of these meetings within the product team.
 
 ### Daily Standup
