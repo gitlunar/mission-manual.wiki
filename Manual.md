@@ -69,7 +69,7 @@
       * As Missions get closer to the top, they should get more defined
     * Each Mission near the top of the backlog requires:
       1. Priority - This is determined by developing an understanding for the need of the Mission from the party requesting the Mission to be completed
-      2. After priority is determined, business/ops team is free to leave while product owner and product team members solidify details of the story
+      2. After priority is determined, business/ops team is free to leave while product owner and product team members solidify details of the Mission
       3. Define and refine acceptance criteria by listing pass/fail testable conditions.
       4. Estimated time of completion
     * Any member requesting a new Mission must have a general idea of what they want
