@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://joinlunar.com/wp-content/uploads/2016/10/blue-red-dots.png" width="320px"/>
+</p>
+
 * ### Product Owner (Rohith + Hunter)
   * Decides the priority of features/projects/tasks and directs team to the most important tasks
   * Sole entity authorized to change the order of backlog items
