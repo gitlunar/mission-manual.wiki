@@ -7,3 +7,7 @@ Our goal at Lunar regarding product management is to operate with a high level o
 In order to make sure we're hitting our deadlines and still moving fast, we will be following this manifesto.
 
 Please take a look at the following sections to familiarize yourselves with the new schedule.
+
+[Glossary](https://github.com/gitlunar/lunar-guide-to-scrum/wiki/Terms-and-Definitions)
+[Roles](https://github.com/gitlunar/lunar-guide-to-scrum/wiki/Roles)
+[Manual](https://github.com/gitlunar/lunar-guide-to-scrum/wiki/Manual)
