@@ -14,20 +14,20 @@
   * **Sprint Backlog**
     * Missions in this column have been decomposed and are ready to be worked on during the sprint.
     * All Missions in this column must be approved through the approval process as described in the Manual section of this manifesto
-  * In Progress
+  * **In Progress**
     * The missions in this column are actively being worked on. At least one engineer is currently working on completing this mission
-  * Code Review
+  * **Code Review**
     * All Missions in this column have an active pull request submitted and are currently awaiting review by another team member. 
     * Missions can go to QA or back to In Progress depending on the changes needed to be made after the code review is finished.
     * Missions in this column should contain a link to their respective pull request
 
-  * QA
+  * **QA**
     * All Missions in this column are being QA's by the Mission Owner and testing team.
     * Missions in this column await feedback before moving on to the next column
 
-  * Simulation
+  * **Simulation**
     * All Missions in this column are staged for release amongst other Missions that fall under the same version.
     * This column signifies completion
 
-  * Done
+  * **Done**
     * The Mission is completed and is live in production
