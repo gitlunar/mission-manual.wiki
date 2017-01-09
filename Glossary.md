@@ -2,8 +2,8 @@
   * "[**Missions**] are deliverables, and can be thought of as units of value. Tasks are things that must be done, in order to deliver the [**Missions**], and so tasks can be thought of as units of work." - Scrum: a Breathtakingly Brief and Agile Introduction
   * Often an individual feature, bug, or chore
 
-* ### Defining Done
-  * Every task/feature/project needs to have a clear definition of what it means to be "done" to avoid any confusion between team members. Confusion is caused when different members each have different definitions of what  it means for the task/feature/project to be completed.
+* ### Defining Launched
+  * Every task/feature/project needs to have a clear definition of what it means to be "launched" to avoid any confusion between team members. Confusion is caused when different members each have different definitions of what  it means for the task/feature/project to be completed.
 
 * ### Backlog
   * All Missions that haven't been started yet. A story can be a bug fix, feature, documentation change, etc.
@@ -29,5 +29,5 @@
     * All Missions in this column are staged for release amongst other Missions that fall under the same version.
     * This column signifies completion
 
-  * **Done**
+  * **Launched**
     * The Mission is completed and is live in production
