@@ -25,7 +25,7 @@
     * All Missions in this column are being QA's by the Mission Owner and testing team.
     * Missions in this column await feedback before moving on to the next column
 
-  * **Staging**
+  * **On Deck**
     * All Missions in this column are staged for release amongst other Missions that fall under the same version.
     * This column signifies completion
 
