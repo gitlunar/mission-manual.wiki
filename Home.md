@@ -1,4 +1,9 @@
-# Lunar's Guide To Scrum
-### Lunar's internal manifesto for product management
+# Lunar's Guide To Scrum and Product Management
 
-![Current State] (http://i.imgur.com/pELz6st.png?1){:width="150px"}
+<img src="http://i.imgur.com/pELz6st.png?1" width="720px"/>
+
+Our goal at Lunar regarding product management is to operate with a high level of autonomy and alignment.
+
+In order to make sure we're hitting our deadlines and still moving fast, we will be following this manifesto.
+
+Please take a look at the following sections to familiarize yourselves with the new schedule.
