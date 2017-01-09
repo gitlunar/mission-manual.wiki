@@ -8,6 +8,6 @@ In order to make sure we're hitting our deadlines and still moving fast, we will
 
 Please take a look at the following sections to familiarize yourselves with the new schedule.
 
-[Glossary](https://github.com/gitlunar/lunar-guide-to-scrum/wiki/Terms-and-Definitions)
-[Roles](https://github.com/gitlunar/lunar-guide-to-scrum/wiki/Roles)
-[Manual](https://github.com/gitlunar/lunar-guide-to-scrum/wiki/Manual)
+1. [Glossary](https://github.com/gitlunar/lunar-guide-to-scrum/wiki/Terms-and-Definitions)
+2. [Roles](https://github.com/gitlunar/lunar-guide-to-scrum/wiki/Roles)
+3. [Manual](https://github.com/gitlunar/lunar-guide-to-scrum/wiki/Manual)
