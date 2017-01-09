@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://joinlunar.com/wp-content/uploads/2016/10/blue-red-dots.png" width="320px"/>
+</p>
+
 * ### Mission
   * "[**Missions**] are deliverables, and can be thought of as units of value. Tasks are things that must be done, in order to deliver the [**Missions**], and so tasks can be thought of as units of work." - Scrum: a Breathtakingly Brief and Agile Introduction
   * Often an individual feature, bug, or chore
