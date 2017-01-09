@@ -9,7 +9,7 @@
     1. What they completed since the last daily scrum
     2. What they expect to finish by the next daily scrum
     3. Any roadblocks in their way to completion of their current Mission
-  * If a team member wishes to work from home that day, they are still required to opt-in to the standup via Slack  Call. The team member must inform and get approval from the product owner of their physical absence.
+  * If a team member wishes to work from home that day, they are still required to opt-in to the standup via Slack  Call. The team member must inform and get approval from the product owner of their physical absence at least 12 hours in advance.
 
 * **Specs** 
   * Time - Beginning of each day at 9:45am, except on the day of sprint planning.
