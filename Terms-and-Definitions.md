@@ -1,0 +1,2 @@
+* ### Defining Done
+  * Every task/feature/project needs to have a clear definition of what it means to be "done" to avoid any confusion between team members. Confusion is caused when different members each have different definitions of what  it means for the task/feature/project to be completed.
