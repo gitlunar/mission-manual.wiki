@@ -58,7 +58,7 @@
   * Ensures all Missions are fully accounted for in terms of their complexity, reducing the number of unexpected tasks that may arise during the sprint.
 
 ### Mission Planning
-> A meeting to discuss and improve the Missions in the backlog.
+> A meeting to discuss and improve the Missions in the backlog. Also used to review product roadmap and track progress of current sprint.
 
 * **Format** 
   * Company Updates
