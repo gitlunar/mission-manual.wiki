@@ -63,6 +63,8 @@
 * **Format** 
   * Company Updates
     * Product owner will deliver high level updates on the status of the business and its goals. Per the request of anyone attending, the product owner can dive deeper into a certain topic.
+  * Roadmap Review
+    * Team reviews the product roadmap to make sure the team is on track to meet the goals and deadlines set.
   * Missions in the backlog
     * Missions are populated by the product owner and presented to discuss with the team members
     * Missions closer to the bottom of the backlog can be left to be more abstract
