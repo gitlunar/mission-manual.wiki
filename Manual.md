@@ -5,26 +5,25 @@
 ### Overview
 > Each item represents a part of the SCRUM schedule; defining the purpose, goals, and issues solved by each of these meetings within the product team.
 
-### Daily Standup
-> A very brief meeting held at the beginning of each day (9:45) with all team members. This meeting is not only to get a status of each team member but also to coordinate efforts and update the expectations of the sprint.
+### Daily Check In
+> Each team member of the product team should check in on slack by posting to the team channel what they're currently working on, what they've accomplished, and what they need help with.
 
 * **Format**
   * Each team member quickly shares the following:
     1. What they completed since the last daily scrum
     2. What they expect to finish by the next daily scrum
     3. Any roadblocks in their way to completion of their current Mission
-  * If a team member wishes to work from home that day, they are still required to opt-in to the standup via Slack  Call. The team member must inform and get approval from the product owner of their physical absence at least 12 hours in advance.
 
 * **Specs** 
-  * Time - Beginning of each day at 9:45am, except on the day of sprint planning.
-  * Length - 15 minutes max
-  * Attendees - All product team members, scrum master, optional for product owner
+  * Time - Check in on slack by 11:30am
+  * Length - N/A
+  * Attendees - Product team members
 
 * **Goals**
-  * This meeting is to inspect and adapt. **Inspection** happens during the meeting. **Adaptation** takes place after the meeting. Issues are supposed to be surfaced during this meeting and then decided which team members should address them.
+  * This check in is to inspect and adapt. Issues are supposed to be surfaced during this check in and then decided which team members should address them.
 
 * **Benefits**
-  * Having a daily standup solves the issues of estimates not being accurately assessed during the sprint planning. Estimates can be updated after the standup so that the expectations are set more realistically as we move forward and will aide in preventing the team from falling behind on deadlines.
+  * Having a daily check in solves the issues of estimates not being accurately assessed during the sprint planning. Estimates can be updated after the check in so that the expectations are set more realistically as we move forward and will aide in preventing the team from falling behind on deadlines.
   * Team members working against other people's work can communicate needs and then set aside time in the day appropriately to help each other out. This prevents team members from randomly asking for help and pulling others out of their current tasks, blocking progress.
   * Also solves confusion and clarifies what someone is working on. **Important for product owner**
 
